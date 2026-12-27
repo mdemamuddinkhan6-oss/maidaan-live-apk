@@ -2,9 +2,9 @@
 
 ## Direct Download
 
-[Download Maidaan Live v2.6.0 APK](https://github.com/mdemamuddinkhan6-oss/maidaan-live/releases/download/v1.0.74/MaidaanLive.apk)
+[Download Maidaan Live v2.7.0 APK](https://github.com/mdemamuddinkhan6-oss/maidaan-live/releases/download/v1.0.76/MaidaanLive.apk)
 
-Direct URL: https://github.com/mdemamuddinkhan6-oss/maidaan-live/releases/download/v1.0.74/MaidaanLive.apk
+Direct URL: https://github.com/mdemamuddinkhan6-oss/maidaan-live/releases/download/v1.0.76/MaidaanLive.apk
 
 ## Install
 
